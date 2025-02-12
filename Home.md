@@ -11,6 +11,6 @@ HyperFocused is a productivity and time management platform designed specificall
 * Adaptive Reminders – Customizable alerts that adjust based on user activity.
 * Gamified Productivity – Encourages engagement with rewards and progress tracking.
 
-## Who is ADHDTime For?
+## Who is HyperFocused For?
 
-ADHDTime is built for individuals with ADHD, but its features can benefit anyone who struggles with procrastination, time blindness, or executive dysfunction. Whether you're a student, professional, or someone looking for better time management, ADHDTime adapts to your needs.
+HyperFocused is built for individuals with ADHD, but its features can benefit anyone who struggles with procrastination, time blindness, or executive dysfunction. Whether you're a student, professional, or someone looking for better time management, HyperFocused adapts to your needs.
