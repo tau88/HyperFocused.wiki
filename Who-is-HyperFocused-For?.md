@@ -1,0 +1,1 @@
+HyperFocused is built for individuals with ADHD, but its features can benefit anyone who struggles with procrastination, time blindness, or executive dysfunction. Whether you're a student, professional, or someone looking for better time management, HyperFocused adapts to your needs.
