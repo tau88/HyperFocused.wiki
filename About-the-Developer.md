@@ -1,0 +1,1 @@
+I am a Master's student who is also working in industry, working on this app in the hopes that it can help individuals with ADHD manage their tasks and time.
