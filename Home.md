@@ -6,7 +6,8 @@ HyperFocused is a productivity and time management platform designed specificall
 
 ## Key Features
 
-* Special Time-Translating Timers - Helps users convert time units to ones users can use intuitively.
-* Task Chunking – Helps users break tasks into smaller, more achievable steps.
+* Customizable Pomodoro tool - HyperFocused has an implementation of the highly utilized Pomodoro technique, along with a wide range of customization to fit any and all users.
+* Special Time-Translating Timers - Helps users convert time units to ones users can use intuitively, using a variety of different units and the ability to create custom units.
+* Task Chunking – Helps users break tasks into smaller, more achievable steps, encouraging progress and making any progress more rewarding.
 * Adaptive Reminders – Customizable alerts that adjust based on user activity.
 * Gamified Productivity – Encourages engagement with rewards and progress tracking.
