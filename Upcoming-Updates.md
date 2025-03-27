@@ -10,3 +10,6 @@
 
 # Nice to Haves
 * Tool 1: Improve graphics and UX
+* Tool 2: Improve graphics and UX
+* Tool 3: Improve graphics and UX
+* Tool 3: Video player and upload
